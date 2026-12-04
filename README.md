@@ -21,6 +21,17 @@ Ketua kelompok:Yoga Aditomo
 | 2  | Guntur Anggoro Rahardianto   | 124140105 |
 | 3  | Muhammad Radhitya Hammam     | 124140189 |
 
+## Checkpoint Minggu 7: Penyimpanan Lokal dan Offline-first
+
+Folder **[Week 7](Week%207/README.md)** melanjutkan Week 6 dengan penyimpanan lokal SQLDelight dan alur offline-first.
+
+- Database lokal (`PengingatDb`) menjadi sumber utama data tugas; jaringan hanya dipakai saat penyegaran.
+- Skema `.sq`: `TugasEntity` untuk daftar tugas dan `Draf` untuk draf form (id = 1).
+- `DriverFactory` dibuat dengan `expect/actual` untuk Android (`AndroidSqliteDriver`), Desktop/JVM (`JdbcSqliteDriver` berkas), dan iOS (`NativeSqliteDriver`, minimal/tidak diuji).
+- Saat mode pesawat/offline, daftar terakhir tetap tampil dari database dan banner offline muncul.
+- Draf form disimpan otomatis dengan `debounce(500)` dan dipulihkan setelah aplikasi dibuka ulang.
+- README Week 7 memuat tabel lima data proyek (preferensi/database/berkas), penjelasan offline-first, alamat API, dan tangkapan layar mode pesawat serta draf.
+
 ## Checkpoint Minggu 6: Networking REST API dengan Ktor
 
 Folder **[Week 6](Week%206/README.md)** berisi aplikasi minggu 5 dengan data tugas diambil dari REST API memakai Ktor.
