@@ -27,7 +27,7 @@ Folder **[Week 10](Week%2010/README.md)** melanjutkan Week 9 dengan Koin dan tes
 
 - `dataModule` dan `uiModule` di `di/ModulAplikasi.kt`; layar memakai `koinViewModel()`.
 - `ModulAplikasiTest` memakai modul uji dan `stopKoin()`.
-- **35 test lulus** lewat `./gradlew :shared:jvmTest`, termasuk 3 UI test (`runComposeUiTest`).
+- **38 test lulus** lewat `./gradlew :shared:jvmTest`, termasuk 3 UI test (`runComposeUiTest`).
 - Bukti hasil test ada di [Week 10/jvmTest.log](Week%2010/jvmTest.log).
 - Draf kebutuhan dan pembagian kerja Sprint 1 ada di [Week 10/SPRINT-1.md](Week%2010/SPRINT-1.md).
 

@@ -46,7 +46,7 @@ Bukti hasil test ada di [`jvmTest.log`](jvmTest.log).
 ### Hasil test
 
 ```
-TOTAL=35, failures=0
+TOTAL=38, failures=0
 Status: BUILD SUCCESSFUL
 ```
 
@@ -58,12 +58,13 @@ Status: BUILD SUCCESSFUL
 | `FormTugasUiTest` | Tombol Simpan nonaktif sampai judul, mata kuliah, dan tenggat lengkap |
 | `LayarAsistenUiTest` | Layar Asisten menampilkan pesan Gagal tanpa crash |
 
-**Unit test** (UiState/ViewModel, fake, modul Koin):
+**Unit test** (UiState/ViewModel, fake, modul Koin) — total 38 test bersama 3 UI test:
 
 | Kelas test | Jumlah |
 |---|---|
 | `DaftarViewModelTest` | 4 |
 | `FormTugasViewModelTest` | 7 |
+| `AsistenViewModelTest` | 3 |
 | `SumberDaftarTugasPalsuTest` | 4 |
 | `SumberTugasPalsuTest` | 4 |
 | `TugasOlahTest` | 3 |

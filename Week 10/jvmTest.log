@@ -8,11 +8,12 @@ SumberDaftarTugasOfflineTest[jvm]: tests=6 failures=0
 SumberDaftarTugasPalsuTest[jvm]: tests=4 failures=0
 SumberTugasPalsuTest[jvm]: tests=4 failures=0
 TugasOlahTest[jvm]: tests=3 failures=0
+AsistenViewModelTest[jvm]: tests=3 failures=0
 DaftarScreenUiTest[jvm]: tests=1 failures=0
 FormTugasUiTest[jvm]: tests=1 failures=0
 LayarAsistenUiTest[jvm]: tests=1 failures=0
 SharedCommonTest[jvm]: tests=1 failures=0
 SharedLogicDesktopTest[jvm]: tests=1 failures=0
 
-TOTAL=35, failures=0
+TOTAL=38, failures=0
 Status: BUILD SUCCESSFUL
