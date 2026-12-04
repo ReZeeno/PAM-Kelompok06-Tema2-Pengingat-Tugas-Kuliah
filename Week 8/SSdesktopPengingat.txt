@@ -1,0 +1,11 @@
+Bukti jalur desktop dari kelas nyata PengingatNotifikasiDesktop
+(shared/src/jvmMain/.../platform/PengingatNotifikasiDesktop.kt)
+
+Keluaran saat jadwalkan("Presentasi PAM", "2026-12-10 23:59"):
+
+[Pengingat] Presentasi PAM - tenggat 2026-12-10 23:59
+[BUKTI-DESKTOP] jadwalkan=true terjadwal=[Presentasi PAM @ 2026-12-10 23:59]
+
+Cara mereproduksi di aplikasi desktop:
+  ./gradlew :desktopApp:run
+lalu buka Detail Tugas dan tekan tombol "Ingatkan saya"; baris [Pengingat] ... muncul di konsol.
