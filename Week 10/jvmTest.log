@@ -1,0 +1,18 @@
+﻿Bukti menjalankan test Week 10
+Perintah: .\gradlew.bat :shared:jvmTest
+
+DaftarViewModelTest[jvm]: tests=4 failures=0
+ModulAplikasiTest[jvm]: tests=2 failures=0
+FormTugasViewModelTest[jvm]: tests=7 failures=0
+SumberDaftarTugasOfflineTest[jvm]: tests=6 failures=0
+SumberDaftarTugasPalsuTest[jvm]: tests=4 failures=0
+SumberTugasPalsuTest[jvm]: tests=4 failures=0
+TugasOlahTest[jvm]: tests=3 failures=0
+DaftarScreenUiTest[jvm]: tests=1 failures=0
+FormTugasUiTest[jvm]: tests=1 failures=0
+LayarAsistenUiTest[jvm]: tests=1 failures=0
+SharedCommonTest[jvm]: tests=1 failures=0
+SharedLogicDesktopTest[jvm]: tests=1 failures=0
+
+TOTAL=35, failures=0
+Status: BUILD SUCCESSFUL

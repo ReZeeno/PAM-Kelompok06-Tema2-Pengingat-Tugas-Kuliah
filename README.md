@@ -21,6 +21,24 @@ Ketua kelompok:Yoga Aditomo
 | 2  | Guntur Anggoro Rahardianto   | 124140105 |
 | 3  | Muhammad Radhitya Hammam     | 124140189 |
 
+## Checkpoint Minggu 10: Testing dan Dependency Injection
+
+Folder **[Week 10](Week%2010/README.md)** melanjutkan Week 9 dengan Koin dan test otomatis.
+
+- `dataModule` dan `uiModule` di `di/ModulAplikasi.kt`; layar memakai `koinViewModel()`.
+- `ModulAplikasiTest` memakai modul uji dan `stopKoin()`.
+- **35 test lulus** lewat `./gradlew :shared:jvmTest`, termasuk 3 UI test (`runComposeUiTest`).
+- Bukti hasil test ada di [Week 10/jvmTest.log](Week%2010/jvmTest.log).
+- Draf kebutuhan dan pembagian kerja Sprint 1 ada di [Week 10/SPRINT-1.md](Week%2010/SPRINT-1.md).
+
+## Checkpoint Minggu 9: Integrasi AI dengan Gemini
+
+Folder **[Week 9](Week%209/README.md)** menambahkan tab **Asisten Tugas**: dari catatan bebas, Gemini menyarankan judul, mata kuliah, tenggat, dan prioritas. Saran tampil sebagai kartu yang bisa dipakai atau diabaikan.
+
+## Checkpoint Minggu 8: Fitur Khusus Platform
+
+Folder **[Week 8](Week%208/README.md)** menambahkan notifikasi pengingat lewat interface `PengingatNotifikasi` dengan implementasi Android/desktop dan versi palsu untuk test.
+
 ## Checkpoint Minggu 7: Penyimpanan Lokal dan Offline-first
 
 Folder **[Week 7](Week%207/README.md)** melanjutkan Week 6 dengan penyimpanan lokal SQLDelight dan alur offline-first.
