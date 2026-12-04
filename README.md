@@ -21,6 +21,25 @@ Ketua kelompok:Yoga Aditomo
 | 2  | Guntur Anggoro Rahardianto   | 124140105 |
 | 3  | Muhammad Radhitya Hammam     | 124140189 |
 
+## Checkpoint Minggu 6: Networking REST API dengan Ktor
+
+Folder **[Week 6](Week%206/README.md)** berisi aplikasi minggu 5 dengan data tugas diambil dari REST API memakai Ktor.
+
+```text
+BASE_URL = https://jsonplaceholder.typicode.com
+GET    /todos?_limit=20   -> daftar tugas
+GET    /todos/{id}        -> detail tugas
+POST   /todos             -> tambah tugas
+PUT    /todos/{id}        -> ubah status
+DELETE /todos/{id}        -> hapus tugas
+```
+
+- DTO `TugasDto` mengikuti JSON server (`id`, `userId`, `title`, `completed`), lalu dipetakan ke model `Tugas`.
+- `DaftarUiState` memakai `sealed interface` dengan tiga keadaan: `Memuat`, `Berhasil`, dan `Gagal`.
+- Error jaringan diterjemahkan menjadi pesan yang jelas dan disertai tombol **Coba lagi**.
+- Layar daftar, detail, dan form tetap memakai ViewModel; sumber data di-inject satu kali dari `App.kt`.
+- Alamat API, tabel REST lengkap, catatan keterbatasan mock, dan tangkapan layar keadaan memuat/error ada di [Week 6/README.md](Week%206/README.md).
+
 ## Checkpoint Minggu 5: Navigasi Antar Layar
 
 Folder **[Week 5](Week%205/README.md)** berisi aplikasi yang sama dengan minggu 4, sekarang memakai Navigation Compose dengan rute bertipe.
