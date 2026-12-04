@@ -1,0 +1,34 @@
+CREATE TABLE TugasEntity (
+    id INTEGER NOT NULL PRIMARY KEY,
+    judul TEXT NOT NULL,
+    kode_mk TEXT NOT NULL,
+    nama_mk TEXT NOT NULL,
+    tenggat TEXT NOT NULL,
+    catatan TEXT,
+    status TEXT NOT NULL,
+    progres INTEGER NOT NULL DEFAULT 0,
+    waktu_selesai TEXT
+);
+
+semua:
+SELECT id, judul, kode_mk, nama_mk, tenggat, catatan, status, progres, waktu_selesai
+FROM TugasEntity
+ORDER BY tenggat, id;
+
+byId:
+SELECT id, judul, kode_mk, nama_mk, tenggat, catatan, status, progres, waktu_selesai
+FROM TugasEntity
+WHERE id = ?;
+
+simpan:
+INSERT OR REPLACE INTO TugasEntity(id, judul, kode_mk, nama_mk, tenggat, catatan, status, progres, waktu_selesai)
+VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?);
+
+hapus:
+DELETE FROM TugasEntity WHERE id = ?;
+
+hapusSemua:
+DELETE FROM TugasEntity;
+
+idMaksimal:
+SELECT coalesce(MAX(id), 0) FROM TugasEntity;
